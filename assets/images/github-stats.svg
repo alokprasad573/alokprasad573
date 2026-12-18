@@ -224,18 +224,18 @@
         <text x="174" y="156" class="t-mono" font-size="11" fill="#FF6B7F">@alokprasad573</text>
         <text x="174" y="174" class="t-body c-muted" font-size="11">Bhilai, India</text>
         <rect x="174" y="186" width="153" height="22" rx="6" fill="#070B16" stroke="#25344D" stroke-width="1"/>
-        <text x="250" y="200.5" text-anchor="middle" class="t-mono c-dim" font-size="9">LIVE SYNC · 2026-12-17</text>
+        <text x="250" y="200.5" text-anchor="middle" class="t-mono c-dim" font-size="9">LIVE SYNC · 2026-12-18</text>
 
         <line x1="58" y1="225" x2="350" y2="225" stroke="url(#gstats-hairline)" stroke-width="1"/>
 
         <rect x="58" y="236" width="92" height="52" rx="9" fill="url(#gstats-glass-alt)" stroke="#25344D" stroke-width="1"/>
         <rect x="68" y="236" width="24" height="2" rx="1" fill="#F5F7FF"/>
         <text x="68" y="253" class="t-mono c-dim" font-size="8.5" letter-spacing="0.4">REPOS</text>
-        <text x="68" y="278" class="t-display" font-size="20" font-weight="700" fill="#F5F7FF">69</text>
+        <text x="68" y="278" class="t-display" font-size="20" font-weight="700" fill="#F5F7FF">71</text>
         <rect x="158" y="236" width="92" height="52" rx="9" fill="url(#gstats-glass-alt)" stroke="#25344D" stroke-width="1"/>
         <rect x="168" y="236" width="24" height="2" rx="1" fill="#5EA0FF"/>
         <text x="168" y="253" class="t-mono c-dim" font-size="8.5" letter-spacing="0.4">ORIGINAL</text>
-        <text x="168" y="278" class="t-display" font-size="20" font-weight="700" fill="#5EA0FF">67</text>
+        <text x="168" y="278" class="t-display" font-size="20" font-weight="700" fill="#5EA0FF">69</text>
         <rect x="258" y="236" width="92" height="52" rx="9" fill="url(#gstats-glass-alt)" stroke="#25344D" stroke-width="1"/>
         <rect x="268" y="236" width="24" height="2" rx="1" fill="#22C55E"/>
         <text x="268" y="253" class="t-mono c-dim" font-size="8.5" letter-spacing="0.4">STARS</text>
@@ -289,10 +289,10 @@
   <text x="1026" y="97" class="t-mono c-dim" font-size="9.5" letter-spacing="0.6">BEST STREAK</text>
   <text x="1026" y="128" class="t-display" font-size="24" font-weight="700" fill="#F5F7FF">16d</text>
 
-  <text x="428" y="172" class="t-mono c-muted" font-size="10.5" font-weight="600" letter-spacing="0.9">PRIMARY LANGUAGE DISTRIBUTION (63 CODED REPOS)</text>
+  <text x="428" y="172" class="t-mono c-muted" font-size="10.5" font-weight="600" letter-spacing="0.9">PRIMARY LANGUAGE DISTRIBUTION (66 CODED REPOS)</text>
   <rect x="428" y="184" width="724" height="14" rx="7" fill="#070B16" stroke="#25344D" stroke-width="0.8"/>
   <g clip-path="url(#gs-stack-clip)" class="gs-bar">
-    <rect x="428" y="184" width="207" height="14" fill="#F7DF1E"/><rect x="635" y="184" width="184" height="14" fill="#F37626"/><rect x="819" y="184" width="126" height="14" fill="#3776AB"/><rect x="945" y="184" width="92" height="14" fill="#247BFF"/><rect x="1037" y="184" width="115" height="14" fill="#FF6B7F"/>
+    <rect x="428" y="184" width="197" height="14" fill="#F7DF1E"/><rect x="625" y="184" width="176" height="14" fill="#F37626"/><rect x="801" y="184" width="132" height="14" fill="#3776AB"/><rect x="933" y="184" width="110" height="14" fill="#247BFF"/><rect x="1043" y="184" width="109" height="14" fill="#FF6B7F"/>
     <rect x="428" y="184" width="724" height="14" fill="url(#gstats-bar-gloss)"/>
   </g>
 
@@ -300,34 +300,34 @@
   <circle cx="434" cy="226" r="4.2" fill="#F7DF1E"/>
   <text x="447" y="230" class="t-body" font-size="12" font-weight="600" fill="#F5F7FF">JavaScript</text>
   <rect x="596" y="222.5" width="102" height="7" rx="3.5" fill="#070B16" stroke="#25344D" stroke-width="0.8"/>
-  <rect x="596" y="222.5" width="35" height="7" rx="3.5" fill="#F7DF1E"/>
-  <text x="774" y="230" text-anchor="end" class="t-mono c-muted" font-size="11">18 (28.6%)</text>
+  <rect x="596" y="222.5" width="33" height="7" rx="3.5" fill="#F7DF1E"/>
+  <text x="774" y="230" text-anchor="end" class="t-mono c-muted" font-size="11">18 (27.3%)</text>
   <circle cx="434" cy="260" r="7" fill="#F37626" fill-opacity="0.16"/>
   <circle cx="434" cy="260" r="4.2" fill="#F37626"/>
   <text x="447" y="264" class="t-body" font-size="12" font-weight="600" fill="#F5F7FF">Jupyter Notebook</text>
   <rect x="596" y="256.5" width="102" height="7" rx="3.5" fill="#070B16" stroke="#25344D" stroke-width="0.8"/>
-  <rect x="596" y="256.5" width="31" height="7" rx="3.5" fill="#F37626"/>
-  <text x="774" y="264" text-anchor="end" class="t-mono c-muted" font-size="11">16 (25.4%)</text>
+  <rect x="596" y="256.5" width="30" height="7" rx="3.5" fill="#F37626"/>
+  <text x="774" y="264" text-anchor="end" class="t-mono c-muted" font-size="11">16 (24.2%)</text>
   <circle cx="434" cy="294" r="7" fill="#3776AB" fill-opacity="0.16"/>
   <circle cx="434" cy="294" r="4.2" fill="#3776AB"/>
   <text x="447" y="298" class="t-body" font-size="12" font-weight="600" fill="#F5F7FF">Python</text>
   <rect x="596" y="290.5" width="102" height="7" rx="3.5" fill="#070B16" stroke="#25344D" stroke-width="0.8"/>
-  <rect x="596" y="290.5" width="21" height="7" rx="3.5" fill="#3776AB"/>
-  <text x="774" y="298" text-anchor="end" class="t-mono c-muted" font-size="11">11 (17.5%)</text>
+  <rect x="596" y="290.5" width="22" height="7" rx="3.5" fill="#3776AB"/>
+  <text x="774" y="298" text-anchor="end" class="t-mono c-muted" font-size="11">12 (18.2%)</text>
   <circle cx="812" cy="226" r="7" fill="#247BFF" fill-opacity="0.16"/>
   <circle cx="812" cy="226" r="4.2" fill="#247BFF"/>
   <text x="825" y="230" class="t-body" font-size="12" font-weight="600" fill="#F5F7FF">TypeScript</text>
   <rect x="974" y="222.5" width="102" height="7" rx="3.5" fill="#070B16" stroke="#25344D" stroke-width="0.8"/>
-  <rect x="974" y="222.5" width="15" height="7" rx="3.5" fill="#247BFF"/>
-  <text x="1152" y="230" text-anchor="end" class="t-mono c-muted" font-size="11">8 (12.7%)</text>
+  <rect x="974" y="222.5" width="18" height="7" rx="3.5" fill="#247BFF"/>
+  <text x="1152" y="230" text-anchor="end" class="t-mono c-muted" font-size="11">10 (15.2%)</text>
   <circle cx="812" cy="260" r="7" fill="#FF6B7F" fill-opacity="0.16"/>
   <circle cx="812" cy="260" r="4.2" fill="#FF6B7F"/>
   <text x="825" y="264" class="t-body" font-size="12" font-weight="600" fill="#F5F7FF">EJS / HTML / Kotlin</text>
   <rect x="974" y="256.5" width="102" height="7" rx="3.5" fill="#070B16" stroke="#25344D" stroke-width="0.8"/>
-  <rect x="974" y="256.5" width="19" height="7" rx="3.5" fill="#FF6B7F"/>
-  <text x="1152" y="264" text-anchor="end" class="t-mono c-muted" font-size="11">10 (15.9%)</text>
+  <rect x="974" y="256.5" width="18" height="7" rx="3.5" fill="#FF6B7F"/>
+  <text x="1152" y="264" text-anchor="end" class="t-mono c-muted" font-size="11">10 (15.2%)</text>
   <rect x="806" y="280" width="346" height="30" rx="8" fill="url(#gstats-glass-alt)" stroke="#25344D" stroke-width="1"/>
   <line x1="818" y1="280.8" x2="1140" y2="280.8" stroke="url(#gstats-spec-top)" stroke-width="0.8"/>
   <text x="820" y="299" class="t-mono c-dim" font-size="10">CODED ARCHIVE COVERAGE</text>
-  <text x="1140" y="299" text-anchor="end" class="t-mono" font-size="11" font-weight="600" fill="#5EA0FF">63 / 69 REPOS</text>
+  <text x="1140" y="299" text-anchor="end" class="t-mono" font-size="11" font-weight="600" fill="#5EA0FF">66 / 71 REPOS</text>
 </svg>
